@@ -73,6 +73,28 @@ impl AuthenticationProvider for ApiKeyAuthenticationProvider {
     }
 }
 
+/// An authentication provider that uses a pre-acquired Bearer token.
+pub struct BearerTokenAuthenticationProvider {
+    token: String,
+}
+
+impl BearerTokenAuthenticationProvider {
+    pub fn new(token: String) -> Self {
+        Self { token }
+    }
+}
+
+#[async_trait]
+impl AuthenticationProvider for BearerTokenAuthenticationProvider {
+    async fn authenticate(
+        &self,
+        _url: &str,
+        _additional_authentication_context: &HashMap<String, String>,
+    ) -> Result<String, Box<dyn std::error::Error + Send + Sync>> {
+        Ok(self.token.clone())
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

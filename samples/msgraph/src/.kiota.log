@@ -1,0 +1,20 @@
+Debug: KiotaBuilder kiota version 1.31.0
+Information: KiotaBuilder loaded description from local source
+Debug: KiotaBuilder step 1 - reading the stream - took 00:00:00.0444023
+Debug: KiotaBuilder step 2 - parsing the document - took 00:00:00.6554066
+Debug: KiotaBuilder step 3 - updating generation configuration from kiota extension - took 00:00:00.0004810
+Debug: KiotaBuilder step 4 - filtering API paths with patterns - took 00:00:00.0057045
+Information: KiotaBuilder Client root URL set to https://graph.microsoft.com/v1.0
+Debug: KiotaBuilder step 5 - checking whether the output should be updated - took 00:00:00.1625754
+Debug: KiotaBuilder step 6 - create uri space - took 00:00:00.0110111
+Debug: KiotaBuilder InitializeInheritanceIndex 00:00:00.0130026
+Debug: KiotaBuilder CreateRequestBuilderClass 00:00:00
+Debug: KiotaBuilder MapTypeDefinitions 00:00:00.0154743
+Debug: KiotaBuilder TrimInheritedModels 00:00:00
+Debug: KiotaBuilder CleanUpInternalState 00:00:00
+Debug: KiotaBuilder step 7 - create source model - took 00:00:00.3385881
+Debug: KiotaBuilder 76ms: Language refinement applied
+Debug: KiotaBuilder step 8 - refine by language - took 00:00:00.0862456
+Debug: KiotaBuilder step 9 - writing files - took 00:00:00.1088614
+Information: KiotaBuilder loaded description from local source
+Debug: KiotaBuilder step 10 - writing lock file - took 00:00:00.2246341
