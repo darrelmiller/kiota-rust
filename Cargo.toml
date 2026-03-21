@@ -1,0 +1,26 @@
+[workspace]
+resolver = "2"
+members = [
+    "kiota-abstractions",
+    "kiota-http-reqwest",
+    "kiota-serialization-json",
+    "e2e-test",
+    "samples/httpbin",
+    "samples/petstore",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/microsoft/kiota-rust"
+
+[workspace.dependencies]
+async-trait = "0.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
+chrono = { version = "0.4.31", features = ["serde"] }
+uuid = { version = "1.4.1", features = ["serde", "v4"] }
+url = "2.5"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

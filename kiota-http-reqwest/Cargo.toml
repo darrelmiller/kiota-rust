@@ -1,0 +1,17 @@
+[package]
+name = "kiota-http-reqwest"
+description = "Reqwest-based HTTP request adapter for Kiota-generated Rust API clients"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+kiota-abstractions = { path = "../kiota-abstractions" }
+async-trait = { workspace = true }
+reqwest = { version = "0.11", features = ["json"] }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }
+kiota-serialization-json = { path = "../kiota-serialization-json" }

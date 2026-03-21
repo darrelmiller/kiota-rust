@@ -1,0 +1,17 @@
+[package]
+name = "httpbin-sample"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "httpbin-demo"
+path = "src/main.rs"
+
+[dependencies]
+kiota-abstractions = { path = "../../kiota-abstractions" }
+kiota-http-reqwest = { path = "../../kiota-http-reqwest" }
+kiota-serialization-json = { path = "../../kiota-serialization-json" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+async-trait = { workspace = true }
+tokio = { workspace = true }

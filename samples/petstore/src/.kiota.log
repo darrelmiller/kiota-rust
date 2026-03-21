@@ -1,0 +1,20 @@
+Debug: KiotaBuilder kiota version 1.31.0
+Information: KiotaBuilder loaded description from local source
+Debug: KiotaBuilder step 1 - reading the stream - took 00:00:00.0235276
+Debug: KiotaBuilder step 2 - parsing the document - took 00:00:00.2298768
+Debug: KiotaBuilder step 3 - updating generation configuration from kiota extension - took 00:00:00.0003062
+Debug: KiotaBuilder step 4 - filtering API paths with patterns - took 00:00:00.0064898
+Information: KiotaBuilder Client root URL set to https://petstore3.swagger.io/api/v3
+Debug: KiotaBuilder step 5 - checking whether the output should be updated - took 00:00:00.0732789
+Debug: KiotaBuilder step 6 - create uri space - took 00:00:00.0088763
+Debug: KiotaBuilder InitializeInheritanceIndex 00:00:00.0087165
+Debug: KiotaBuilder CreateRequestBuilderClass 00:00:00
+Debug: KiotaBuilder MapTypeDefinitions 00:00:00.0214271
+Debug: KiotaBuilder TrimInheritedModels 00:00:00
+Debug: KiotaBuilder CleanUpInternalState 00:00:00
+Debug: KiotaBuilder step 7 - create source model - took 00:00:00.1640705
+Debug: KiotaBuilder 73ms: Language refinement applied
+Debug: KiotaBuilder step 8 - refine by language - took 00:00:00.0811875
+Debug: KiotaBuilder step 9 - writing files - took 00:00:00.0808885
+Information: KiotaBuilder loaded description from local source
+Debug: KiotaBuilder step 10 - writing lock file - took 00:00:00.0951498

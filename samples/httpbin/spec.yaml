@@ -1,0 +1,147 @@
+openapi: 3.0.3
+info:
+  title: httpbin
+  description: A simple HTTP Request & Response Service
+  version: 0.9.2
+servers:
+  - url: https://httpbin.org
+paths:
+  /get:
+    get:
+      operationId: getRequest
+      summary: Returns the GET request's data.
+      responses:
+        '200':
+          description: The request data
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HttpbinResponse'
+  /ip:
+    get:
+      operationId: getIp
+      summary: Returns the requester's IP Address.
+      responses:
+        '200':
+          description: The IP address
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/IpResponse'
+  /uuid:
+    get:
+      operationId: getUuid
+      summary: Returns a UUID4.
+      responses:
+        '200':
+          description: A UUID4
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UuidResponse'
+  /user-agent:
+    get:
+      operationId: getUserAgent
+      summary: Returns the user-agent.
+      responses:
+        '200':
+          description: The user agent
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserAgentResponse'
+  /headers:
+    get:
+      operationId: getHeaders
+      summary: Returns the incoming request's HTTP headers.
+      responses:
+        '200':
+          description: The request headers
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HeadersResponse'
+  /post:
+    post:
+      operationId: postData
+      summary: Returns the POSTed data.
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: The POST data
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HttpbinResponse'
+  /delete:
+    delete:
+      operationId: deleteRequest
+      summary: Returns the DELETE request's data.
+      responses:
+        '200':
+          description: The request data
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HttpbinResponse'
+  /status/{codes}:
+    get:
+      operationId: getStatus
+      summary: Returns the given HTTP Status code.
+      parameters:
+        - name: codes
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: The requested status code
+components:
+  schemas:
+    HttpbinResponse:
+      type: object
+      properties:
+        args:
+          type: object
+          additionalProperties:
+            type: string
+        data:
+          type: string
+        headers:
+          type: object
+          additionalProperties:
+            type: string
+        origin:
+          type: string
+        url:
+          type: string
+        method:
+          type: string
+    IpResponse:
+      type: object
+      properties:
+        origin:
+          type: string
+    UuidResponse:
+      type: object
+      properties:
+        uuid:
+          type: string
+    UserAgentResponse:
+      type: object
+      properties:
+        user-agent:
+          type: string
+    HeadersResponse:
+      type: object
+      properties:
+        headers:
+          type: object
+          additionalProperties:
+            type: string

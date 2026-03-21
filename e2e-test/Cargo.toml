@@ -1,0 +1,11 @@
+[package]
+name = "petstore-client"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kiota-abstractions = { path = "../kiota-abstractions" }
+kiota-serialization-json = { path = "../kiota-serialization-json" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+async-trait = { workspace = true }

@@ -1,0 +1,10 @@
+pub mod httpbin_client;
+pub mod delete;
+pub mod get;
+pub mod headers;
+pub mod ip;
+pub mod models;
+pub mod post;
+pub mod status;
+pub mod user_agent;
+pub mod uuid;

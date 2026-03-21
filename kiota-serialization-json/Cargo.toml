@@ -1,0 +1,17 @@
+[package]
+name = "kiota-serialization-json"
+description = "JSON serialization/deserialization for Kiota-generated Rust API clients"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+kiota-abstractions = { path = "../kiota-abstractions" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }
